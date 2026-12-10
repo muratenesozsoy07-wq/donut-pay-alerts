@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpayalerts",
+  "version": "1.0.0",
+  "name": "Donut Pay Alerts",
+  "description": "TikTok live style payment reactions and top donor tracker for Donut SMP (MC 26.2).",
+  "authors": [
+    "DonutAlerts"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.donutalerts.DonutPayAlertsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
